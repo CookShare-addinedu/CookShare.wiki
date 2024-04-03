@@ -6,6 +6,19 @@
      <li><a href="">설치가이드(내용없음)</a></li>
    </ul>
 
+<h1> 🔁  Agile process </h1>
+   <ul>
+     <li><a href=""> 1️⃣ 계획</a></li>
+        <ol>
+         <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/UseCase">UseCase</a></li>
+         <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/ERD">ERD</a></li>
+        </ol>
+     <li><a href="">분석</a></li>
+     <li><a href="">설계</a></li>
+     <li><a href="">구현</a></li>
+     <li><a href="">시험</a></li>
+     <li><a href="">유지보수</a></li>
+   </ul>
 <h1> 🌱 개발 과정 </h1>
    <ul>
      <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/UseCase">UseCase</a></li>
@@ -25,18 +38,6 @@
      <li><a href="Project Issue Convention">Project Issue Convention</a></li>
      <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/Coding-Convention">Coding Convention</a></li>
      <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/Packaging-Convention">Packaging Convention</a></li>
-   </ul>
-
-
-
-<h1> 🔁  Agile process </h1>
-   <ul>
-     <li><a href="">계획</a></li>
-     <li><a href="">분석</a></li>
-     <li><a href="">설계</a></li>
-     <li><a href="">구현</a></li>
-     <li><a href="">시험</a></li>
-     <li><a href="">유지보수</a></li>
    </ul>
 
 
