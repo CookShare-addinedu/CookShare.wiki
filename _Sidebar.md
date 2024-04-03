@@ -44,21 +44,29 @@
 
 
 <h1> 🤝  Ground Rule </h1>
-   <ul>
-     <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/TeamRule">Team Rule</a></li>
+  <ol style="list-style-type: none;">
+       <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/TeamRule">Team Rule</a></li>
+       <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/GitHubRule">GitHub Rule</a></li>
+        <ol style="list-style-type: none;">
+           <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/%EA%B8%B0%ED%9A%8D">기획안</a></li>
+        </ol>
      <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/GitHubRule">GitHub Rule</a></li>
+        <ol style="list-style-type: none;">
+           <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/%EA%B8%B0%ED%9A%8D">기획안</a></li>
+        </ol>
      <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/CodeConvention">Code Convention</a></li>
      <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/Pull-Requests-Convention">Pull Requests Convention</a></li>
      <li><a href="Project Issue Convention">Project Issue Convention</a></li>
      <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/Coding-Convention">Coding Convention</a></li>
      <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/Packaging-Convention">Packaging Convention</a></li>
-   </ul>
+   
+ </ol>
 
 
 <h1> 🗓️  Planning </h1>
    <details>
      <summary>
-        0️⃣ 0주차
+        0주차
      </summary>
        <ul>
         <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/0320">2024_03_20</a></li>
@@ -71,7 +79,7 @@
    </details>
    <details>
     <summary>
-        1️⃣  1주차
+        1주차
      </summary>
        <ul>
         <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/0402">2024_04_02</a></li>
@@ -82,7 +90,7 @@
    </details>
    <details>
     <summary>
-        2️⃣  2주차
+        2주차
      </summary>
        <ul>
         <li><a href="">2024_04_08</a></li>
@@ -93,7 +101,7 @@
    </details>
    <details>
     <summary>
-        3️⃣ 3주차
+        3주차
      </summary>
        <ul>
         <li><a href="">2024_04_15</a></li>
@@ -105,7 +113,7 @@
    </details>
    <details>
     <summary>
-        4️⃣  4주차
+        4주차
      </summary>
        <ul>
         <li><a href="">2024_04_22</a></li>
@@ -117,7 +125,7 @@
    </details>
    <details>
     <summary>
-        5️⃣ 5주차
+        5주차
      </summary>
        <ul>
         <li><a href="">2024_04_29</a></li>
