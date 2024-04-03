@@ -8,7 +8,7 @@
 * 사용자들은 음식을 나누고 교환할 수 있는 기능을 제공
 
 # 💯 Team Ladder 
-  사람과 사람 사이의 소통의 다리를 놓는 네 명의 개발자
+  사람과 사람 사이의 나눔과 소통의 다리를 놓는 네 명의 개발자
 * 조장 : <a href="https://github.com/AN-js">`안정선`</a>
 * 조원 : <a href="https://github.com/UKC1">`김강민`</a>
 * 조원 : <a href="https://github.com/eun-su-jeong">`은수정`</a>
