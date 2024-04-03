@@ -6,6 +6,12 @@
      <li><a href="">설치가이드(내용없음)</a></li>
    </ul>
 
+<h1> ✨  개발 과정 </h1>
+   <ul>
+     <li><a href="">API 스펙 </a></li>
+     <li><a href="">ERD</a></li>
+     <li><a href="">설치가이드(내용없음)</a></li>
+   </ul>
 
 
 <h1> 🤝  Ground Rule </h1>
