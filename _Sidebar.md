@@ -1,12 +1,12 @@
 <h1><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki">HOME</a></h1>
-<h1> 🌱 FoodShare </h1>
+<h1> ✨ FoodShare </h1>
    <ul>
      <li><a href="">사용설명서(내용없음)</a></li>
      <li><a href="">기술스택(내용없음)</a></li>
      <li><a href="">설치가이드(내용없음)</a></li>
    </ul>
 
-<h1> ✨  개발 과정 </h1>
+<h1> 🌱 개발 과정 </h1>
    <ul>
      <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/UseCase">UseCase</a></li>
      <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/ERD">ERD</a></li>
