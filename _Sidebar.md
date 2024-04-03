@@ -8,9 +8,9 @@
 
 <h1> 🔁  Agile process </h1>
    <ol style="list-style-type: none;">
-     <li>계획</li>
+     <li>기획</li>
         <ol style="list-style-type: none;">
-           <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/UseCase">UseCase</a></li>
+           <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/%EA%B8%B0%ED%9A%8D">기획안</a></li>
         </ol>
      <li>분석</li>
         <ol style="list-style-type: none;">
