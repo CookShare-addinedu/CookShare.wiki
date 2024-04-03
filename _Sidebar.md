@@ -8,9 +8,10 @@
 
 <h1> ✨  개발 과정 </h1>
    <ul>
-     <li><a href="">API 스펙 </a></li>
+     <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/UseCase">UseCase</a></li>
      <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/ERD">ERD</a></li>
      <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/%ED%99%94%EB%A9%B4%EC%84%A4%EA%B3%84">화면설계</a></li>
+     <li><a href="">API(내용없음)</a></li>
    </ul>
 
 
