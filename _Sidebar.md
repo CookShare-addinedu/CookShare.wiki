@@ -50,8 +50,8 @@
              <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/TeamRule">팀 규칙 (Team Rule)</a></li>
              <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/GitHubRule">GitHub 규칙 (GitHub Rule)</a></li>
              <ol style="list-style-type: none;">
-                <li><a href="">풀 리퀘스트 규칙 (Pull Requests Convention)</a></li>
-                <li><a href="">이슈 관리 규칙 (Project Issue Convention)</a></li>
+                <li><a href="">Pull Requests Convention</a></li>
+                <li><a href="">Project Issue Convention</a></li>
              </ol>
           </ol>
      <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/CodeConvention">코드 컨벤션 (Code Conventions)</a></li>
