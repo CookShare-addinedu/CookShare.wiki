@@ -28,3 +28,5 @@
         <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/0403">2024_04_03</a></li>
        </ul>
    </details>
+
+<h1> 🤝  Ground Rule </h1>
