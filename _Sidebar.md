@@ -9,7 +9,7 @@
 <h1> ✨  개발 과정 </h1>
    <ul>
      <li><a href="">API 스펙 </a></li>
-     <li><a href="">ERD</a></li>
+     <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/ERD">ERD</a></li>
      <li><a href="">설치가이드(내용없음)</a></li>
    </ul>
 
