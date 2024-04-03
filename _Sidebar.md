@@ -51,7 +51,7 @@
              <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/GitHubRule">GitHub 규칙 (GitHub Rule)</a></li>
              <ol style="list-style-type: none;">
                 <li><a href="">Pull Requests Convention</a></li>
-                <li><a href="">Project Issue Convention</a></li>
+                <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/Project_Issue">Project Issue Convention</a></li>
              </ol>
           </ol>
      <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/CodeConvention">코드 컨벤션 (Code Conventions)</a></li>
