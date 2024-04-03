@@ -1,12 +1,19 @@
 <h1><a href="">HOME</a></h1>
 <h1> 🌱 FoodShare </h1>
    <ul>
-     <li><a href="">사용설명서</a></li>
-     <li><a href="">기술스택</a></li>
-     <li><a href="">설치가이드</a></li>
+     <li><a href="">사용설명서(내용없음)</a></li>
+     <li><a href="">기술스택(내용없음)</a></li>
+     <li><a href="">설치가이드(내용없음)</a></li>
    </ul>
 <h1> 🗓️  Planning </h1>
    <details>
      <summary>
-        1주차
+        0️⃣ 0주차
      </summary>
+       <ul>
+         <li><a href="">2024_03_20</a></li>
+         <li><a href="">2024_03_21</a></li>
+         <li><a href="">2024_03_22</a></li>
+         <li><a href="">2024_03_25</a></li>
+         <li><a href="">2024_03_26</a></li>
+      </ul>
