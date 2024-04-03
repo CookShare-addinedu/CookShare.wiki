@@ -1,1 +1,4 @@
-# Pull Requests Convention
+# PR규칙
+
+* merge 하기 전에 "오류" "필요없는 파일" 확인 부탁드려요
+* merge 할 때 팀 동료들의 의견 확인 한 뒤에 merge 진행해주세요
