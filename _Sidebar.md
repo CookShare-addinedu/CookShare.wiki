@@ -43,22 +43,25 @@
 
 
 
-<h1> 🤝  Ground Rule </h1>
+<h1> 🤝 Rule </h1>
   <ol style="list-style-type: none;">
-       <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/TeamRule">Team Rule</a></li>
-       <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/GitHubRule">GitHub Rule</a></li>
+       <li><a href="">그라운드 룰 (Ground Rules)</a></li>
+          <ol style="list-style-type: none;">
+             <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/TeamRule">팀 규칙 (Team Rule)</a></li>
+             <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/GitHubRule">GitHub 규칙 (GitHub Rule)</a></li>
+             <ol style="list-style-type: none;">
+                <li><a href="">풀 리퀘스트 규칙 (Pull Requests Convention)</a></li>
+                <li><a href="">이슈 관리 규칙 (Project Issue Convention)</a></li>
+             </ol>
+          </ol>
+     <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/CodeConvention">코드 컨벤션 (Code Conventions)</a></li>
         <ol style="list-style-type: none;">
-           <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/%EA%B8%B0%ED%9A%8D">기획안</a></li>
+           <li><a href="">코드 형식 (Code Formatting)</a></li>
+           <li><a href="">네이밍 규칙 (Naming Conventions)</a></li>
+           <li><a href="">주석 규칙 (Commenting Rules)</a></li>
+           <li><a href="">에러 처리 규칙 (Error Handling)</a></li>
         </ol>
-     <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/GitHubRule">GitHub Rule</a></li>
-        <ol style="list-style-type: none;">
-           <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/%EA%B8%B0%ED%9A%8D">기획안</a></li>
-        </ol>
-     <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/CodeConvention">Code Convention</a></li>
-     <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/Pull-Requests-Convention">Pull Requests Convention</a></li>
-     <li><a href="Project Issue Convention">Project Issue Convention</a></li>
-     <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/Coding-Convention">Coding Convention</a></li>
-     <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/Packaging-Convention">Packaging Convention</a></li>
+    <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/Packaging-Convention">패키징 컨벤션 (Packaging Convention)</a></li>
    
  </ol>
 
