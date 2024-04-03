@@ -5,6 +5,18 @@
      <li><a href="">기술스택(내용없음)</a></li>
      <li><a href="">설치가이드(내용없음)</a></li>
    </ul>
+
+
+
+<h1> 🤝  Ground Rule </h1>
+   <ul>
+     <li><a href="">Team Rule</a></li>
+     <li><a href="">GitHub Rule</a></li>
+     <li><a href="">Commit Convention</a></li>
+     <li><a href="">Coding Convention</a></li>
+   </ul>
+
+
 <h1> 🗓️  Planning </h1>
    <details>
      <summary>
@@ -26,7 +38,54 @@
        <ul>
         <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/0402">2024_04_02</a></li>
         <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/0403">2024_04_03</a></li>
+        <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/0404">2024_04_04</a></li>
+        <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/0405">2024_04_05</a></li>
+       </ul>
+   </details>
+   <details>
+    <summary>
+        2️⃣  2주차
+     </summary>
+       <ul>
+        <li><a href="">2024_04_08</a></li>
+        <li><a href="">2024_04_09</a></li>
+        <li><a href="">2024_04_11</a></li>
+        <li><a href="">2024_04_12</a></li>
+       </ul>
+   </details>
+   <details>
+    <summary>
+        3️⃣ 3주차
+     </summary>
+       <ul>
+        <li><a href="">2024_04_15</a></li>
+        <li><a href="">2024_04_16</a></li>
+        <li><a href="">2024_04_17</a></li>
+        <li><a href="">2024_04_18</a></li>
+        <li><a href="">2024_04_19</a></li>
+       </ul>
+   </details>
+   <details>
+    <summary>
+        4️⃣  4주차
+     </summary>
+       <ul>
+        <li><a href="">2024_04_22</a></li>
+        <li><a href="">2024_04_23</a></li>
+        <li><a href="">2024_04_24</a></li>
+        <li><a href="">2024_04_25</a></li>
+        <li><a href="">2024_04_26</a></li>
+       </ul>
+   </details>
+   <details>
+    <summary>
+        5️⃣ 5주차
+     </summary>
+       <ul>
+        <li><a href="">2024_04_29</a></li>
+        <li><a href="">2024_04_30</a></li>
+        <li><a href="">2024_05_01</a></li>
+        <li><a href="">2024_05_02</a></li>
        </ul>
    </details>
 
-<h1> 🤝  Ground Rule </h1>
