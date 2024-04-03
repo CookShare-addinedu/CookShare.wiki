@@ -18,8 +18,12 @@
         <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/0326">2024_03_26 (주간일정정리)</a></li>
         <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/0327">2024_03_27</a></li>
       </ul>
+   </details>
+   <details>
     <summary>
         1️⃣  1주차
      </summary>
        <ul>
         <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/0402">2024_04_02</a></li>
+       </ul>
+   </details>
