@@ -1,4 +1,4 @@
-<h1><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki">HOME</a></h1>
+<h1><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki"> 🏠 HOME</a></h1>
 <h1> ✨ FoodShare </h1>
    <ul>
      <li><a href="">사용설명서(내용없음)</a></li>
