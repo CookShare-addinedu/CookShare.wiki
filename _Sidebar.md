@@ -45,7 +45,7 @@
 
 <h1> 🤝 Rule </h1>
   <ol style="list-style-type: none;">
-       <li><a href="">그라운드 룰 (Ground Rules)</a></li>
+       <li>그라운드 룰 (Ground Rules)</li>
           <ol style="list-style-type: none;">
              <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/TeamRule">팀 규칙 (Team Rule)</a></li>
              <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/GitHubRule">GitHub 규칙 (GitHub Rule)</a></li>
