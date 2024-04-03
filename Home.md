@@ -9,10 +9,10 @@
 </br>
 
 # 💯 Team Ladder
-* 조장 : 안정선
-* 조원 : 김강민
-* 조원 : 은수정
-* 조원 : 오현수
+* 조장 : <a href="https://github.com/AN-js">`안정선`</a>
+* 조원 : <a href="https://github.com/UKC1">`김강민`</a>
+* 조원 : <a href="https://github.com/eun-su-jeong">`은수정`</a>
+* 조원 : <a href="https://github.com/5hyunsu">`오현수`</a>
 
 # 💬 프로젝트 진행은 어떻게 하였나요?
 * 전체적인 과정을 `Github` 내에서 해결하고자 노력했어요.
