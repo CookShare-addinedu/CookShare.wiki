@@ -28,6 +28,18 @@
    </ul>
 
 
+
+<h1> 🔁  Agile process </h1>
+   <ul>
+     <li><a href="">계획</a></li>
+     <li><a href="">분석</a></li>
+     <li><a href="">설계</a></li>
+     <li><a href="">구현</a></li>
+     <li><a href="">시험</a></li>
+     <li><a href="">유지보수</a></li>
+   </ul>
+
+
 <h1> 🗓️  Planning </h1>
    <details>
      <summary>
