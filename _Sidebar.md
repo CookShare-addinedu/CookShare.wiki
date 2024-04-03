@@ -11,7 +11,7 @@
         0️⃣ 0주차
      </summary>
        <ul>
-         <li><a href="">2024_03_20</a></li>
+         <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/0320">2024_03_20</a></li>
          <li><a href="">2024_03_21</a></li>
          <li><a href="">2024_03_22</a></li>
          <li><a href="">2024_03_25</a></li>
