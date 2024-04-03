@@ -50,7 +50,7 @@
              <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/TeamRule">팀 규칙 (Team Rule)</a></li>
              <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/GitHubRule">GitHub 규칙 (GitHub Rule)</a></li>
              <ol style="list-style-type: none;">
-                <li><a href="">Pull Requests Convention</a></li>
+                <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/Pull-Requests">Pull Requests Convention</a></li>
                 <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/Project_Issue">Project Issue Convention</a></li>
              </ol>
           </ol>
