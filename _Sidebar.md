@@ -12,8 +12,11 @@
    <ul>
      <li><a href="">Team Rule</a></li>
      <li><a href="">GitHub Rule</a></li>
-     <li><a href="">Commit Convention</a></li>
+     <li><a href="">Code Convention</a></li>
+     <li><a href="">Pull Requests Convention</a></li>
+     <li><a href="">Project Issue Convention</a></li>
      <li><a href="">Coding Convention</a></li>
+     <li><a href="">Packaging Convention</a></li>
    </ul>
 
 
