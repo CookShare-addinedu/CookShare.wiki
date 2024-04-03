@@ -16,13 +16,13 @@
 
 <h1> 🤝  Ground Rule </h1>
    <ul>
-     <li><a href="">Team Rule</a></li>
-     <li><a href="">GitHub Rule</a></li>
-     <li><a href="">Code Convention</a></li>
-     <li><a href="">Pull Requests Convention</a></li>
-     <li><a href="">Project Issue Convention</a></li>
-     <li><a href="">Coding Convention</a></li>
-     <li><a href="">Packaging Convention</a></li>
+     <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/TeamRule">Team Rule</a></li>
+     <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/GitHubRule">GitHub Rule</a></li>
+     <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/CodeConvention">Code Convention</a></li>
+     <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/Pull-Requests-Convention">Pull Requests Convention</a></li>
+     <li><a href="Project Issue Convention">Project Issue Convention</a></li>
+     <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/Coding-Convention">Coding Convention</a></li>
+     <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/Packaging-Convention">Packaging Convention</a></li>
    </ul>
 
 
