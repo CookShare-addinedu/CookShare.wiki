@@ -56,7 +56,7 @@
           </ol>
      <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/CodeConvention">코드 컨벤션 (Code Conventions)</a></li>
         <ol style="list-style-type: none;">
-           <li><a href="">코드 형식 (Code Formatting)</a></li>
+           <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/Code-Formatting">코드 형식 (Code Formatting)</a></li>
            <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/Naming-Conventions">네이밍 규칙 (Naming Conventions)</a></li>
            <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/Commenting-Rules">주석 규칙 (Commenting Rules)</a></li>
            <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/Error-Handling">에러 처리 규칙 (Error Handling)</a></li>
