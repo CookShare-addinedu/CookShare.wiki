@@ -69,7 +69,7 @@
 <h1> 🗓️  Planning </h1>
    <details>
      <summary>
-        0주차
+        0주차 (03.20 ~ 03.27)
      </summary>
        <ul>
         <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/0320">2024_03_20</a></li>
@@ -82,7 +82,7 @@
    </details>
    <details>
     <summary>
-        1주차
+        1주차 (04.01 ~ 04.05)
      </summary>
        <ul>
         <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/0402">2024_04_02</a></li>
@@ -93,7 +93,7 @@
    </details>
    <details>
     <summary>
-        2주차
+        2주차 (04.08 ~ 04.12)
      </summary>
        <ul>
         <li><a href="">2024_04_08</a></li>
@@ -104,7 +104,7 @@
    </details>
    <details>
     <summary>
-        3주차
+        3주차 (04.15 ~ 04.19)
      </summary>
        <ul>
         <li><a href="">2024_04_15</a></li>
@@ -116,7 +116,7 @@
    </details>
    <details>
     <summary>
-        4주차
+        4주차 (04.22 ~ 04.26)
      </summary>
        <ul>
         <li><a href="">2024_04_22</a></li>
@@ -128,7 +128,7 @@
    </details>
    <details>
     <summary>
-        5주차
+        5주차 (04.29 ~ 05.03)
      </summary>
        <ul>
         <li><a href="">2024_04_29</a></li>
