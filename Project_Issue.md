@@ -24,6 +24,10 @@ reviewer 들의 리뷰가 완료되면 merge 를 진행합니다.
 
 pojects(칸반보드)로 이동하여 작업한 이슈와 PR카드를 Done 으로 이동시킵니다.
 
+# ISSUE label 규칙 
+
+- Default 9개 에서 수정, 추가, 삭제 
+
 # ISSUE 템플릿
 
 ### ❓ Issue 한줄 요약
