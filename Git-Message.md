@@ -1,3 +1,5 @@
+# ❗❗❗ 검토 필요  ❗❗❗
+
 # git이 적용되어 있는 진행 중인 프로젝트 루트 디렉토리에 .gitmessage.txt 파일 생성 후 아래의 예를 보고 커스텀 
 
 # 📋 Git message Template
@@ -84,3 +86,12 @@ related to: #30, #50
 
 (줄이 겹친다던지 버그가 생겼을 때는 esc를 누르면 된다.)
 
+<img src="https://github.com/FoodShare-addinedu/FoodShare/assets/148300331/09c59ee3-b528-435f-890a-cbb17788dd64"/>
+
+-- INSERT -- 모드에서 빠져나오려면 esc를 누르면 되고 :wq를 입력하여 저장 및 종료하면 커밋 메시지가 입력된다.
+
+<img src="https://github.com/FoodShare-addinedu/FoodShare/assets/148300331/ef011fed-5319-4539-938f-4af388172027"/>
+
+<img src="https://github.com/FoodShare-addinedu/FoodShare/assets/148300331/3168c472-0b4b-4adf-bcf6-5f53fda22df1"/>
+
+<img src="https://github.com/FoodShare-addinedu/FoodShare/assets/148300331/ea9e24a3-4fbc-434b-8323-9ada0f354973"/>
