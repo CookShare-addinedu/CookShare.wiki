@@ -53,6 +53,7 @@
                 <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/Commit-Message">Commit Message Convention</a></li>
                 <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/Pull-Requests">Pull Requests Convention</a></li>
                 <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/Project_Issue">Project Issue Convention</a></li>
+                <li><a href="">Git Message Convention</a></li>
              </ol>
           </ol>
      <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/CodeConvention">코드 컨벤션 (Code Conventions)</a></li>
