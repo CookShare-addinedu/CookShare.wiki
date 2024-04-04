@@ -2,6 +2,8 @@
 
 이슈를 생성하고 pojects(칸반보드)를 추가합니다.
 
+#  앞에 BE , FE 붙여서 Todo Progress 진행
+
 생성한 이슈에서 pojects 를 설정합니다.
 - 작업을 시작하거나 진행중이라면 pojects 의 상태를 In progress로 변경합니다.(선택)
 develop에서 파생되는 브랜치를 생성합니다.
