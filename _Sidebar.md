@@ -134,7 +134,7 @@
         <li><a href="">2024_04_29</a></li>
         <li><a href="">2024_04_30</a></li>
         <li><a href="">2024_05_01</a></li>
-        <li><a href="">2024_05_02</a></li>
+        <li><a href="">2024_05_02 (D-Day)</a></li>
        </ul>
    </details>
 
