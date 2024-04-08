@@ -21,6 +21,7 @@
            <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/ERD">ERD</a></li>
            <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/%ED%99%94%EB%A9%B4%EC%84%A4%EA%B3%84"> 화면설계</a></li>
            <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EC%84%A4%EA%B3%84">Directory</a></li>
+           <li><a href="">API 설계</a></li>
          </ol>
      <li>구현</li>
          <ol>
