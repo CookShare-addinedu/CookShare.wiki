@@ -150,4 +150,12 @@
 
 
 
-<h1> 📚  Annotation </h1>
+<h1> 📚 reference</h1>
+<details>
+     <summary>
+        API 레퍼런스 
+     </summary>
+       <ul>
+        <li><a href="https://notion.notion.site/API-c3e913774a4c4cef930142139f51052b">노션 API (feat.김강민님)</a></li>
+      </ul>
+   </details>
