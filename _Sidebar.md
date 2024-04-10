@@ -70,6 +70,12 @@
  </ol>
 
 
+<h1> 🔍  Mentor </h1>
+<ol style="list-style-type: none;">
+       <li><a href="https://">1회 04.09 </a></li>
+
+
+
 <h1> 🗓️  Planning </h1>
    <details>
      <summary>
