@@ -63,7 +63,8 @@
            <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/Naming-Conventions">네이밍 규칙 (Naming Conventions)</a></li>
            <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/Commenting-Rules">주석 규칙 (Commenting Rules)</a></li>
            <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/Error-Handling">에러 처리 규칙 (Error Handling)</a></li>
-           <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/API-%EC%84%A4%EA%B3%84-(RESTful-API)">API 설계 (RESTful API)</a></li>
+           <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/API-(notion)">API 설계 (RESTful API)</a></li>
+           <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/API-%EC%84%A4%EA%B3%84-(RESTful-API)">API 설계 참고 (RESTful API)</a></li>
         </ol>
     <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/Packaging-Convention">패키징 컨벤션 (Packaging Convention)</a></li>
    
