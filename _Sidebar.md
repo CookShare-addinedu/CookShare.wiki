@@ -72,7 +72,7 @@
 
 <h1> 🔍  Mentor </h1>
 <ol style="list-style-type: none;">
-       <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/1%ED%9A%8C-04.09">1회 04.09 </a></li>
+       <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/1%ED%9A%8C-04.09-(feat.-%EC%A1%B0%EC%9E%A5%EB%8B%98-%ED%95%84%EA%B8%B0-%EC%9E%90%EB%A3%8C-,-%EA%B0%95%EB%AF%BC%EB%8B%98-%EB%A0%88%ED%8D%BC%EB%9F%B0%EC%8A%A4-%EC%B6%94%EA%B0%80)">1회 04.09 </a></li>
 </ol>
 
 
