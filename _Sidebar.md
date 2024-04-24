@@ -42,7 +42,7 @@
                </ol>
             <li>기능구현</li>
                <ol style="list-style-type: none;">
-                  <li><a href="https://github.com/FoodShare-addinedu/FoodShare/pull/45">로그인</a><li>
+                  <li><a href="https://github.com/FoodShare-addinedu/FoodShare/pull/45">로그인</a></li>
                   <li><a href="https://github.com/FoodShare-addinedu/FoodShare/pull/72">게시판수정,삭제</a></li>
                   <li><a href="https://github.com/FoodShare-addinedu/FoodShare/pull/46">채팅기능구현①</a></li>
                   <li><a href="https://github.com/FoodShare-addinedu/FoodShare/pull/52">채팅기능구현②</a></li>
