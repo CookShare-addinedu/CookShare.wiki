@@ -31,6 +31,7 @@
                  <li><a href="https://github.com/FoodShare-addinedu/FoodShare/pull/75">회원가입</a></li>
                  <li><a href="https://github.com/FoodShare-addinedu/FoodShare/pull/69">유효성검사</a></li>
                  <li><a href="https://github.com/FoodShare-addinedu/FoodShare/pull/66">Mypage</a></li>
+                 <li><a href="https://github.com/FoodShare-addinedu/FoodShare/pull/59">OnBoardingPage</a></li>
                </ol>
             <li>기능구현</li>
             <li>DB구현</li>
