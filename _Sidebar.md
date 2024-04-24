@@ -42,6 +42,11 @@
                </ol>
             <li>기능구현</li>
             <li>DB구현</li>
+              <ol style="list-style-type: none;">
+                <li><a href="">MySql</a></li>
+                <li><a href="">MongoDB</a></li>
+                <li><a href="">Redis</a></li>
+
          </ol>
      <li>시험</li>
          <ol>
