@@ -46,8 +46,7 @@
                 <li><a href="">MySql</a></li>
                 <li><a href="">MongoDB</a></li>
                 <li><a href="">Redis</a></li>
-
-         </ol>
+             </ol>
      <li>시험</li>
          <ol>
             <li>테스트코드</li>
