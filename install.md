@@ -6,13 +6,13 @@
 ## MongoDB
 
 ## Redis
-###(1) application.properties
+### (1) application.properties
 
 spring.data.redis.host=localhost
 
 spring.data.redis.port=6379
 
-###(2)build.gradle
+### (2)build.gradle
 
 implementation 'org.springframework.boot:spring-boot-starter-data-redis'
 
