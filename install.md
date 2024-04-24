@@ -41,6 +41,26 @@ implementation 'redis.clients:jedis'
 
 # API 
 
+##  웹소켓
+### (1) application.properties
+
+### (2) build.gradle
+
+implementation 'org.springframework.boot:spring-boot-starter-websocket'
+
+## 파일업로드 관련 
+
+### (1) application.properties
+
+file.upload-dir=/path/to/your/upload/directory
+
+file.location-dir=/path/to/your/location
+
+### (2) build.gradle
+
+
+
+
 ## 카카오 SDK
 
 ##  CoolSMS
