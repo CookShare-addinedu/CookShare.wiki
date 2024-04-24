@@ -36,6 +36,7 @@
                  <li><a href="https://github.com/FoodShare-addinedu/FoodShare/pull/59">OnBoardingPage</a></li>
                  <li><a href="https://github.com/FoodShare-addinedu/FoodShare/pull/47">MainPage</a></li>
                  <li><a href="https://github.com/FoodShare-addinedu/FoodShare/pull/73">Search</a></li>
+                 <li><a href="https://github.com/FoodShare-addinedu/FoodShare/pull/50">채팅방목록조회</a></li>
                </ol>
             <li>기능구현</li>
             <li>DB구현</li>
