@@ -44,6 +44,7 @@
                <ol style="list-style-type: none;">
                   <li><a href="https://github.com/FoodShare-addinedu/FoodShare/pull/72">게시판수정,삭제</a></li>
                   <li><a href="https://github.com/FoodShare-addinedu/FoodShare/pull/63">채팅방sse기본알림</a></li>
+                  <li><a href="https://github.com/FoodShare-addinedu/FoodShare/pull/62">채팅서비스 세분화</a></li>
                </ol>
             <li>DB구현</li>
               <ol style="list-style-type: none;">
