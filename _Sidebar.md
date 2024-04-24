@@ -3,7 +3,7 @@
    <ul>
      <li><a href="">사용설명서(내용없음)</a></li>
      <li><a href="">기술스택(내용없음)</a></li>
-     <li><a href="">설치가이드(내용없음)</a></li>
+     <li><a href="https://github.com/FoodShare-addinedu/FoodShare/wiki/install">설치가이드(프로그램,api)</a></li>
    </ul>
 
 <h1> 🔁  Agile process </h1>
