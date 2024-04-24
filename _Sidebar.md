@@ -41,11 +41,14 @@
                  <li><a href="https://github.com/FoodShare-addinedu/FoodShare/pull/64">채팅sse알림</a></li>
                </ol>
             <li>기능구현</li>
+               <ol style="list-style-type: none;">
+                  <li><a href="https://github.com/FoodShare-addinedu/FoodShare/pull/72">게시판수정,삭제</a><li>
+               </ol>
             <li>DB구현</li>
               <ol style="list-style-type: none;">
-                <li><a href="">MySql</a></li>
-                <li><a href="">MongoDB</a></li>
-                <li><a href="">Redis</a></li>
+                <li>MySql</li>
+                <li>MongoDB</li>
+                <li>Redis</li>
              </ol>
      <li>시험</li>
          <ol>
