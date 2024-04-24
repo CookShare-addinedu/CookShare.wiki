@@ -28,6 +28,7 @@
             <li>화면구현</li>
                <ol style="list-style-type: none;">
                  <li><a href="https://github.com/FoodShare-addinedu/FoodShare/pull/34">Header,Footer</a></li>
+                 <li><a href="https://github.com/FoodShare-addinedu/FoodShare/pull/36">Title manager</a></li>
                  <li><a href="https://github.com/FoodShare-addinedu/FoodShare/pull/28">로그인</a></li>
                  <li><a href="https://github.com/FoodShare-addinedu/FoodShare/pull/75">회원가입</a></li>
                  <li><a href="https://github.com/FoodShare-addinedu/FoodShare/pull/69">유효성검사</a></li>
