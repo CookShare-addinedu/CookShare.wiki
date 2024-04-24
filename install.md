@@ -3,6 +3,14 @@
 
 ## MySql
 
+### (1) application.properties
+
+spring.datasource.url=jdbc:log4jdbc:mysql://localhost:3306/foodshare?useSSL=false&serverTimezone=UTC
+
+### (2) build.gradle
+
+implementation 'org.springframework.boot:spring-boot-starter'
+
 ## MongoDB
 ### (1) application.properties
 
