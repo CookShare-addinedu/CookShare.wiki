@@ -27,7 +27,8 @@
          <ol>
             <li>화면구현</li>
                <ol style="list-style-type: none;">
-                 <li><a href="https://github.com/FoodShare-addinedu/FoodShare/pull/28">로그인 페이지 </li>
+                 <li><a href="https://github.com/FoodShare-addinedu/FoodShare/pull/28">로그인</li>
+                 <li><a href="https://github.com/FoodShare-addinedu/FoodShare/pull/75">회원가입</li>
                </ol>
             <li>기능구현</li>
             <li>DB구현</li>
