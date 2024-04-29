@@ -65,8 +65,13 @@
      <li>유지보수</li>
           <ol>
             <li>CI / CD</li>
+            <li>Refactor</li>
+               <ol style="list-style-type: none;">
+                   <li><a href="https://github.com/FoodShare-addinedu/FoodShare/issues/78">채팅 리펙토링</a></li>
+                   <li><a href="https://github.com/FoodShare-addinedu/FoodShare/issues/80">채팅 리펙토링(FE)</a></li>
+                   <li><a href="https://github.com/FoodShare-addinedu/FoodShare/issues/82">알림분리(BE)</a></li>
+              </ol>
          </ol>
-   </ol>
 
 
 
