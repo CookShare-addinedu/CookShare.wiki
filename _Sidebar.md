@@ -64,6 +64,7 @@
                 <li>MongoDB</li>
                 <li>Redis</li>
              </ol>
+           </ol>
      <li>시험</li>
          <ol>
             <li>테스트코드</li>
