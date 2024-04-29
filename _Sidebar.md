@@ -28,22 +28,30 @@
             <li>화면구현</li>
                <ol style="list-style-type: none;">
                  <li><a href="https://github.com/FoodShare-addinedu/FoodShare/pull/34">Header,Footer</a></li>
+                  <li><a href="https://github.com/FoodShare-addinedu/FoodShare/issues/87">Header,Footer기능추가</a></li>
                  <li><a href="https://github.com/FoodShare-addinedu/FoodShare/pull/36">Title manager</a></li>
                  <li><a href="https://github.com/FoodShare-addinedu/FoodShare/pull/28">로그인</a></li>
                  <li><a href="https://github.com/FoodShare-addinedu/FoodShare/pull/75">회원가입</a></li>
+                 <li><a href="https://github.com/FoodShare-addinedu/FoodShare/issues/89">register 주소 API bottom popup</a></li>
                  <li><a href="https://github.com/FoodShare-addinedu/FoodShare/pull/69">유효성검사</a></li>
                  <li><a href="https://github.com/FoodShare-addinedu/FoodShare/pull/66">Mypage</a></li>
                  <li><a href="https://github.com/FoodShare-addinedu/FoodShare/pull/59">OnBoardingPage</a></li>
+                 <li><a href="https://github.com/FoodShare-addinedu/FoodShare/pull/88">Header, Footer 컴포넌트에 필요한 기능 구현</a></li>
                  <li><a href="https://github.com/FoodShare-addinedu/FoodShare/pull/47">MainPage</a></li>
                  <li><a href="https://github.com/FoodShare-addinedu/FoodShare/pull/73">Search</a></li>
                  <li><a href="https://github.com/FoodShare-addinedu/FoodShare/pull/46">채팅기능구현</a></li>
                  <li><a href="https://github.com/FoodShare-addinedu/FoodShare/pull/50">채팅방목록조회</a></li>
                  <li><a href="https://github.com/FoodShare-addinedu/FoodShare/pull/64">채팅sse알림</a></li>
-               </ol>
+                 <li><a href="https://github.com/FoodShare-addinedu/FoodShare/pull/81">chat_fe 시큐리티 경로 적용및 , 데이터 전송 구조 변경</a></li>
+              </ol>
             <li>기능구현</li>
                <ol style="list-style-type: none;">
                   <li><a href="https://github.com/FoodShare-addinedu/FoodShare/pull/45">로그인</a></li>
-                  <li><a href="https://github.com/FoodShare-addinedu/FoodShare/pull/72">게시판수정,삭제</a></li>
+                   <li><a href="https://github.com/FoodShare-addinedu/FoodShare/issues/91">토큰에 id, location, nickname 포함해서 발행</a></li>
+                   <li><a href="https://github.com/FoodShare-addinedu/FoodShare/issues/93">회원가입 확인 생성시간, 수정시간 자동 적용</a></li>
+                   <li><a href="https://github.com/FoodShare-addinedu/FoodShare/pull/94">토큰 재발급, 로그아웃 토큰 관리</a></li>
+                   <li><a href="https://github.com/FoodShare-addinedu/FoodShare/pull/92">토큰에 id, location, nickname 포함해서 발행</a></li>
+                   <li><a href="https://github.com/FoodShare-addinedu/FoodShare/pull/72">게시판수정,삭제</a></li>
                   <li><a href="https://github.com/FoodShare-addinedu/FoodShare/pull/73">Search</a></li>
                   <li><a href="https://github.com/FoodShare-addinedu/FoodShare/pull/46">채팅기능구현①</a></li>
                   <li><a href="https://github.com/FoodShare-addinedu/FoodShare/pull/52">채팅기능구현②</a></li>
